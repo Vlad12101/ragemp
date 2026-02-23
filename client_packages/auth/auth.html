@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Authentication</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="bg-overlay"></div>
+
+    <main class="auth-shell">
+      <section class="auth-card">
+        <div class="auth-header">
+          <h1 id="auth-title">Welcome</h1>
+          <p id="auth-subtitle">Secure authentication required</p>
+        </div>
+
+        <form id="auth-form" autocomplete="off">
+          <label class="input-group">
+            <span>Username</span>
+            <input id="username" type="text" maxlength="24" placeholder="Username" />
+          </label>
+
+          <label class="input-group">
+            <span>Password</span>
+            <input id="password" type="password" maxlength="64" placeholder="Password" />
+          </label>
+
+          <label class="input-group" id="confirm-group">
+            <span>Confirm password</span>
+            <input id="confirmPassword" type="password" maxlength="64" placeholder="Confirm password" />
+          </label>
+
+          <div id="message-box" class="message-box"></div>
+
+          <button id="submit-btn" class="submit-btn" type="submit">CONTINUE</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

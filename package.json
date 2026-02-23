@@ -1,0 +1,23 @@
+{
+  "name": "ragemp-server-boilerplate",
+  "version": "1.0.0",
+  "description": "Scalable RAGE:MP server with auth, jobs, dealership and MySQL persistence",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "eslint ."
+  },
+  "keywords": ["ragemp", "nodejs", "mysql"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.11.3"
+  },
+  "devDependencies": {
+    "eslint": "^9.11.1",
+    "nodemon": "^3.1.7"
+  }
+}
